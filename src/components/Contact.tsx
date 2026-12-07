@@ -14,7 +14,7 @@ import {
   Download,
   FileText,
 } from "lucide-react";
-import { GithubIcon, LinkedinIcon, TelegramIcon } from "./SocialIcons";
+import { GithubIcon, LinkedinIcon } from "./SocialIcons";
 
 export default function Contact() {
   const { language, isRTL, data } = useLanguage();
@@ -65,7 +65,7 @@ export default function Contact() {
           <p className="mt-4 text-slate-400 max-w-2xl text-sm sm:text-base">
             {isRTL
               ? "برای بررسی پروژه‌های جدید، موقعیت‌های شغلی تمام‌وقت یا مشاوره فنی، از طریق راه‌های زیر با من در ارتباط باشید."
-              : "Have an exciting project, full-time remote opportunity, or frontend challenge? Reach out directly via email, Telegram, or message."}
+              : "Have an exciting project, full-time remote opportunity, or frontend challenge? Reach out directly via email, LinkedIn, or message."}
           </p>
         </div>
 
@@ -123,27 +123,6 @@ export default function Contact() {
               <div className="p-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 group-hover:border-emerald-400 group-hover:text-emerald-400 transition-all">
                 <Download className="w-4 h-4" />
               </div>
-            </a>
-
-            {/* Telegram Card */}
-            <a
-              href={data.personal.telegram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cyber-glass rounded-2xl p-5 border border-slate-800 hover:border-cyan-500/40 transition-all flex items-center justify-between group block"
-            >
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0 group-hover:scale-105 transition-transform">
-                  <TelegramIcon className="w-5 h-5" />
-                </div>
-                <div>
-                  <div className="text-xs font-mono text-slate-400">TELEGRAM</div>
-                  <div className="text-sm font-semibold text-slate-100 group-hover:text-cyan-400 transition-colors">
-                    {data.personal.telegramUsername}
-                  </div>
-                </div>
-              </div>
-              <ArrowIcon className="w-4 h-4 text-slate-400 group-hover:text-cyan-400 transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-all" />
             </a>
 
             {/* LinkedIn & GitHub Double Card */}

@@ -17,7 +17,7 @@ import {
   ShieldCheck,
   Download,
 } from "lucide-react";
-import { GithubIcon, LinkedinIcon, TelegramIcon } from "./SocialIcons";
+import { GithubIcon, LinkedinIcon } from "./SocialIcons";
 
 export default function Hero() {
   const { language, isRTL, data } = useLanguage();
@@ -131,16 +131,6 @@ export default function Hero() {
                 aria-label="LinkedIn"
               >
                 <LinkedinIcon className="w-4 h-4" />
-              </a>
-
-              <a
-                href={data.personal.telegram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2.5 rounded-lg cyber-glass border border-slate-700/60 text-slate-300 hover:text-cyan-400 hover:border-cyan-500/50 hover:shadow-[0_0_12px_rgba(0,240,255,0.3)] transition-all"
-                aria-label="Telegram"
-              >
-                <TelegramIcon className="w-4 h-4" />
               </a>
             </div>
           </div>
