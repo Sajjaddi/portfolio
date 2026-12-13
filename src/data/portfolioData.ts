@@ -178,8 +178,8 @@ export const portfolioData: PortfolioData = {
     },
     hybrid: {
       title: {
-        en: "Hybrid / On-Site",
-        fa: "هیبرید و حضوری",
+        en: "Hybrid",
+        fa: "هیبرید",
       },
       badge: {
         en: "Tehran, Iran",
@@ -530,6 +530,32 @@ export const portfolioData: PortfolioData = {
     },
   ],
   experience: [
+    {
+      company: { en: "Hami System Sharif", fa: "حامی سیستم شریف" },
+      role: { en: "Front-End Developer", fa: "توسعه‌دهنده فرانت‌اند" },
+      location: { en: "Tehran, Iran", fa: "تهران" },
+      period: { en: "Mar 2026 – Present", fa: "اسفند ۱۴۰۴ – تاکنون" },
+      type: { en: "Full-Time", fa: "تمام‌وقت" },
+      description: {
+        en: "Developing scalable front-end architectures, responsive dashboards, and interactive data visualization interfaces for AI-powered enterprise document and media analysis platforms.",
+        fa: "توسعه معماری‌های مقیاس‌پذیر فرانت‌اند، داشبوردهای واکنش‌گرا و رابط‌های بصری‌سازی داده برای پلتفرم‌های سازمانی تحلیل اسناد و رسانه مبتنی بر هوش مصنوعی.",
+      },
+      bulletPoints: {
+        en: [
+          "Develop and maintain scalable front-end architectures for enterprise web applications using React, Next.js, and TypeScript.",
+          "Build responsive dashboards and interactive data visualization interfaces for AI-powered document and media analysis platforms.",
+          "Collaborate with back-end and AI teams to integrate REST APIs, handle asynchronous processing flows, and manage complex client-side states.",
+          "Focus on reusable UI component systems, role-based access flows, and front-end performance optimization.",
+        ],
+        fa: [
+          "توسعه و نگهداری معماری‌های مقیاس‌پذیر فرانت‌اند برای وب‌اپلیکیشن‌های سازمانی با React، Next.js و TypeScript.",
+          "ساخت داشبوردهای واکنش‌گرا و رابط‌های تعاملی بصری‌سازی داده برای پلتفرم‌های تحلیل اسناد و رسانه مبتنی بر هوش مصنوعی.",
+          "همکاری نزدیک با تیم‌های بک‌اند و هوش مصنوعی جهت یکپارچه‌سازی REST APIها، مدیریت جریان‌های پردازش ناهمگام و مدیریت وضعیت‌های پیچیده.",
+          "تمرکز بر سیستم‌های کامپوننت UI قابل استفاده مجدد، جریان‌های دسترسی مبتنی بر نقش (RBAC) و بهینه‌سازی عملکرد فرانت‌اند.",
+        ],
+      },
+      technologies: ["React", "Next.js", "TypeScript", "REST APIs"],
+    },
     {
       company: { en: "Clinic Kamyar", fa: "کلینیک تخصصی کامیار" },
       role: { en: "Lead Frontend & DevOps Engineer (Freelance)", fa: "راهبر فرانت‌اند و دواپس (پروژه‌ای)" },
